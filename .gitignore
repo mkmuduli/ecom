@@ -1,0 +1,52 @@
+# Maven / Java
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+*.log
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+
+# Generated files
+/generated-sources/
+/generated-test-sources/
+
+# Temporary
+*.tmp
+*.bak
+*~
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
